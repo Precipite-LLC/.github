@@ -1,7 +1,7 @@
 # Precipite
 
 ## About
-Precipite is a quantitative strategies company.
+Precipite is an international quantitative strategies company.
 
 ## Contact
 Contact us at [precipite.com](https://precipite.com).
